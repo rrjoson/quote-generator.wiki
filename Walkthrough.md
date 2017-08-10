@@ -25,3 +25,6 @@
 * Inside your `quote-generator/App.js` file, add this list of [quotes](https://gist.github.com/rrjoson/183946fd2ef2bc7705d32d0d5fd35150). Replace the contents of the View component with this [code](https://gist.github.com/rrjoson/2b71423e0870429993057888df97dc2a). Afterward, add this [code](https://gist.github.com/rrjoson/2c5af242671e1f52329d39754f86e2a5) inside the styles.container object to center the text. 
 
 * Inside the styles object, add your styling for the message and author text using this [code](https://gist.github.com/rrjoson/a557b9b171cad3de5d72d0b3fca04b33). Now that you have finished setting up your styling for the message and author text, replace this [code](https://gist.github.com/rrjoson/1a12ba747d1fa2d047c8adc1726e5273) with this [one](https://gist.github.com/rrjoson/5704fe49f977edec9634ff170844c445).
+
+# Adding the button
+* Now for you to be able to add a button, we need to import it first. Replace this [code](https://gist.github.com/rrjoson/ce2efc61111840bddd73ff6b75e5f5e4) with [this](https://gist.github.com/rrjoson/59042764532f8a41025ecfb6c4eacd0d). After importing it, you can now add this [snippet](https://gist.github.com/rrjoson/5253832fac2df663158d7034e20389c4) below this [code](https://gist.github.com/rrjoson/01c0ebf61b8c98848f8ace08e43af348) to add the button.
