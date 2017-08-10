@@ -17,8 +17,6 @@
 6. Start your app
 `yarnpkg start`
 
-*after it runs successfully, it will show a QR code
-
-7. Open the app in your phone
-  1. Open expo in your phone
-  2. Scan the QR code  
+7. Open expo in your phone
+ 
+8. Scan the QR code  
