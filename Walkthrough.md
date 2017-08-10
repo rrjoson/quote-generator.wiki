@@ -5,7 +5,7 @@
 2. Install Create React Native App 
 `npm install -g create-react-native-app`
 
-3. Initialize you App
+3. Initialize your App
 `create-react-native-app quote-generator`
 
 4. Install [Expo](https://expo.io/) on your phone and your computer
@@ -18,4 +18,4 @@
 
 7. Open expo in your phone
  
-8. Scan the QR code  
+8. Scan the QR code
