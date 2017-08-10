@@ -19,3 +19,7 @@
 7. Open expo in your phone
  
 8. Scan the QR code
+
+
+# Quote Generator
+* Inside your `quote-generator/app.js` file, add this list of [quotes](https://gist.github.com/rrjoson/183946fd2ef2bc7705d32d0d5fd35150).
