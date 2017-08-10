@@ -22,4 +22,4 @@
 
 
 # Quote Generator
-* Inside your `quote-generator/app.js` file, add this list of [quotes](https://gist.github.com/rrjoson/183946fd2ef2bc7705d32d0d5fd35150). Replace the contents of the View component with this [code](https://gist.github.com/rrjoson/2b71423e0870429993057888df97dc2a). C
+* Inside your `quote-generator/App.js` file, add this list of [quotes](https://gist.github.com/rrjoson/183946fd2ef2bc7705d32d0d5fd35150). Replace the contents of the View component with this [code](https://gist.github.com/rrjoson/2b71423e0870429993057888df97dc2a). Afterward, add this [code](https://gist.github.com/rrjoson/2c5af242671e1f52329d39754f86e2a5) inside the styles.container object to center the text. 
