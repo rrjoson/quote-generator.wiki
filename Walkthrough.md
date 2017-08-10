@@ -15,3 +15,10 @@
 
 # Dynamic quotes
 * Replace your render method with this [code](https://gist.github.com/rrjoson/5594100424452c1203e1ebcd14b62fb7). Now tapping the button should changem the currenlty shown quote.
+
+# Custom fonts
+
+* Import font using this: `import { Font } from 'expo';`. Add this to your state: `isFontLoaded: false,`. Load the font on mount [CODE](https://gist.github.com/rrjoson/1bc1da346d5d8c9b81b2607ffadae211)
+
+* Setup in render using this code: `const { isFontLoaded } = this.state;`. Add fonts to styling. [CODE](https://gist.github.com/rrjoson/abff481e6bcc793d86986a536dd57da5)
+
