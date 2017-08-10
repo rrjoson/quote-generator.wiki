@@ -31,3 +31,5 @@
 
 * For us to actually make our app work, update your button component with this [revision](https://gist.github.com/rrjoson/2639ce2d03889e4c3e63dbe9668d2ccf/revisions). Now let's add our function using this [code](https://gist.github.com/). Lastly, add your state with this [snippet](https://gist.github.com/rrjoson/697450ff672d6ab43c1abe2d5a9dafc1).
 
+# Dynamic quotes
+* Replace your render method with this [code](https://gist.github.com/rrjoson/5594100424452c1203e1ebcd14b62fb7). Now tapping the button should changem the currenlty shown quote.
