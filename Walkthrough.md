@@ -22,4 +22,4 @@
 
 
 # Quote Generator
-* Inside your `quote-generator/app.js` file, add this list of [quotes](https://gist.github.com/rrjoson/183946fd2ef2bc7705d32d0d5fd35150). Replace the contents of the View component with this [code](https://gist.github.com/rrjoson/2b71423e0870429993057888df97dc2a).
+* Inside your `quote-generator/app.js` file, add this list of [quotes](https://gist.github.com/rrjoson/183946fd2ef2bc7705d32d0d5fd35150). Replace the contents of the View component with this [code](https://gist.github.com/rrjoson/2b71423e0870429993057888df97dc2a). C
